@@ -1,0 +1,4 @@
+order_id,customer_id,product,amount,order_date,status,order_year_month
+1,1.0,Phone,500.0,2023-01-01,completed,2023-01
+2,1.0,Laptop,,2023-02-01,completed,2023-02
+3,,Tablet,300.0,2023-03-15,cancelled,2023-03

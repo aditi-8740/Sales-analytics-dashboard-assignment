@@ -1,0 +1,3 @@
+customer_id,name,email,region,signup_date,is_valid_email
+2,Alice,aliceemail.com,Unknown,2023-05-05,False
+1,John,john@email.com,North,2024-01-01,True

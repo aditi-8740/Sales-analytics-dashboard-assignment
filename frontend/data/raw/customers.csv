@@ -1,0 +1,4 @@
+customer_id,name,email,region,signup_date
+1, John ,John@Email.com, North ,2023-01-01
+1, John ,john@email.com, North ,2024-01-01
+2,Alice,aliceemail.com,,2023-05-05

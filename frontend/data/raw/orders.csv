@@ -1,0 +1,4 @@
+order_id,customer_id,product,amount,order_date,status
+1,1,Phone,500,2023-01-01,Done
+2,1,Laptop,,01/02/2023,completed
+3,,Tablet,300,03-15-2023,canceled
